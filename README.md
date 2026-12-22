@@ -30,10 +30,13 @@
 | Project | Type | What was delivered |
 |---|---|---|
 | [Xaritoo](https://xaritoo.com/) | SaaS platform | Super app for Nepal. Shopping, food, groceries and parcels with vendor, rider and admin panels |
+| [XaritooPOS](https://xaritoopos.com/) | SaaS platform | POS and business management for shops, restaurants, pharmacies and salons |
+| [XaritooJewellery](https://jewellery.xaritoopos.com/) | SaaS platform | Jewellery ERP for gold shops in the Gulf |
 | [Trixel Pro](https://trixelpro.com/) | SaaS platform | Sales, credit and staff targets for salon product dealers |
 | [GenerateInvoice](https://generateinvoice.store/) | SaaS platform | Free invoice maker with PDFs, taxes and 30+ currencies |
 | [E-Bike Canada](https://sporty-mediumblue-hedgehog-89.hostingersite.com/) | E-commerce | E-bike sales and rentals with live booking, 3D product views and owner dashboard |
 | [Karvannall Professional](https://karvannall.in/) | E-commerce | Hair care store for India plus a wholesale portal for salons |
+| [HobbyKitz](https://www.hobbykitz.com.au/) | SEO, 1 year | Ranked a Sydney hobby store at the top of Google in Australia |
 | [Dmariyo](https://dmariyo.com/) | E-commerce | US hair care store with bundles and US warehouse delivery |
 | [Karisva](https://karisva.com/) | E-commerce | Multi-brand beauty store with USD and INR pricing and rewards |
 | [Tophimal Professional](https://tophimal.in/) | E-commerce | Herbal hair care store for India |
@@ -51,7 +54,7 @@ Luxury store interfaces, logos and brand kits, social media posts and ad creativ
 
 ### SEO work
 
-SEO audits for preownedpro.ca, laundryhub.com.np and karvannall.com, a 28-page SEO master plan for Kamana Freight, and a monthly SEO programme for a Dallas salon.
+One year of SEO for hobbykitz.com.au, ranked at the top in Australia. SEO audits for preownedpro.ca, laundryhub.com.np and karvannall.com, a 28-page SEO master plan for Kamana Freight, and a monthly SEO programme for a Dallas salon.
 
 ### AI and automation work
 
