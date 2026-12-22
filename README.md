@@ -3,7 +3,7 @@
 
 <p align="center">
 <a href="https://beeebas.github.io/"><img src="https://img.shields.io/badge/Portfolio-beeebas.github.io-A3E635?style=for-the-badge&labelColor=0B0D10" alt="Portfolio"></a>
-<a href="https://chharitosewa.com/worldwide/"><img src="https://img.shields.io/badge/Agency-Chharito%20Sewa-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Chharito Sewa"></a>
+<a href="https://chharitosewa.com/"><img src="https://img.shields.io/badge/Agency-Chharito%20Sewa-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Chharito Sewa"></a>
 <a href="https://wa.me/9779829311182"><img src="https://img.shields.io/badge/WhatsApp-%2B977%209829311182-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B0D10" alt="WhatsApp"></a>
 <a href="https://www.linkedin.com/in/bibas-bajgain/"><img src="https://img.shields.io/badge/LinkedIn-bibas--bajgain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0D10" alt="LinkedIn"></a>
 <a href="mailto:bibas.baj@gmail.com"><img src="https://img.shields.io/badge/Email-bibas.baj%40gmail.com-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Email"></a>
@@ -44,7 +44,7 @@
 | [TackTrip](https://tacktrip.com/) | Business website | Treks and tours in Nepal and India with a partner portal |
 | [Kamana Freight](https://kamanafreight.com/) | Business website | Full rebuild and SEO plan for a Kathmandu freight forwarder |
 | [ScrapDog](https://scrapdog.ca/) | Business website | Junk removal site with local pages for 15 Ontario towns |
-| [Chharito Sewa](https://chharitosewa.com/worldwide/) | Business website | Digital agency site for SEO, web and AI services |
+| [Chharito Sewa](https://chharitosewa.com/) | Business website | Digital agency site for SEO, web and AI services |
 
 Source code for these projects is private. Ask me for a walkthrough.
 
