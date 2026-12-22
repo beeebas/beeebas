@@ -1,9 +1,10 @@
 <h1 align="center">Hi, I'm Bibas Baj</h1>
-<p align="center"><b>Web developer and SEO consultant from Nepal</b><br>I build online stores, booking sites and web apps, then get them found on Google and in AI answers.</p>
+<p align="center"><b>Computer engineer from Nepal</b> · B.E. in Computer Engineering<br>I build websites, web apps, AI agents, Python automation and blockchain apps, then get them found on Google and in AI answers.</p>
 
 <p align="center">
 <a href="https://beeebas.github.io/"><img src="https://img.shields.io/badge/Portfolio-beeebas.github.io-A3E635?style=for-the-badge&labelColor=0B0D10" alt="Portfolio"></a>
 <a href="https://chharitosewa.com/worldwide/"><img src="https://img.shields.io/badge/Agency-Chharito%20Sewa-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Chharito Sewa"></a>
+<a href="https://wa.me/9779829311182"><img src="https://img.shields.io/badge/WhatsApp-%2B977%209829311182-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B0D10" alt="WhatsApp"></a>
 <a href="mailto:bibas.baj@gmail.com"><img src="https://img.shields.io/badge/Email-bibas.baj%40gmail.com-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Email"></a>
 </p>
 
@@ -14,8 +15,13 @@
 - **Websites and stores** with WordPress, WooCommerce and Elementor, including custom themes and plugins
 - **Web apps and SaaS** in React and TypeScript with logins, dashboards, payments and admin panels
 - **SEO, GEO and AEO** audits, keyword research, schema and content plans
+- **AI agents** that answer customers, qualify leads, write content and act in your tools, built on Claude and OpenAI with RAG and tool calling
+- **Blockchain** Solidity smart contracts, tokens, NFT collections, staking and dApps on Ethereum, Polygon and BNB Chain
+- **Python** FastAPI back ends, web scraping, data pipelines and scripts
 - **Automation** with n8n for leads, outreach, alerts and reports
-- **Web3** smart contracts and wallet connections
+- **Chatbots** for websites, WhatsApp and Messenger
+- **Servers and DevOps** with Docker, Coolify, Cloudflare and SSL
+- **Mobile apps** for customers, riders and vendors
 - **Design** for brands, social media, proposals and reports
 
 ### My products
@@ -38,6 +44,15 @@
 
 Client code stays private. Ask me for a walkthrough.
 
+### AI and automation work
+
+| Project | What it does |
+|---|---|
+| AI store builder | Merchant types a prompt and AI builds the whole online store. Next.js, Postgres, Claude, Stripe Connect |
+| TikTok Shop operations | Ads data pipeline, reports and alerts for a US TikTok Shop. n8n, PostgreSQL, TikTok APIs |
+| AI sales team | Finds leads, sends outreach, follows up, books calls and drafts proposals |
+| Petrol pump billing | FastAPI and React billing for fuel stations in Nepal with VAT, eSewa and Khalti |
+
 ### Tools
 
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
@@ -47,6 +62,11 @@ Client code stays private. Ask me for a walkthrough.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?logo=openai&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
@@ -55,7 +75,10 @@ Client code stays private. Ask me for a walkthrough.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)
+![Polygon](https://img.shields.io/badge/Polygon-7B3FE4?logo=polygon&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?logo=hardhat&logoColor=black)
 
 ### Let's work together
 
-Have a site to build or a keyword to rank for? Email **bibas.baj@gmail.com** and I'll reply with a plan and a price.
+Have a site to build or a keyword to rank for? WhatsApp **+977 982-9311182** or email **bibas.baj@gmail.com** and I'll reply with a plan and a price.
