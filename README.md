@@ -5,6 +5,7 @@
 <a href="https://beeebas.github.io/"><img src="https://img.shields.io/badge/Portfolio-beeebas.github.io-A3E635?style=for-the-badge&labelColor=0B0D10" alt="Portfolio"></a>
 <a href="https://chharitosewa.com/worldwide/"><img src="https://img.shields.io/badge/Agency-Chharito%20Sewa-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Chharito Sewa"></a>
 <a href="https://wa.me/9779829311182"><img src="https://img.shields.io/badge/WhatsApp-%2B977%209829311182-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B0D10" alt="WhatsApp"></a>
+<a href="https://www.linkedin.com/in/bibas-bajgain/"><img src="https://img.shields.io/badge/LinkedIn-bibas--bajgain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0D10" alt="LinkedIn"></a>
 <a href="mailto:bibas.baj@gmail.com"><img src="https://img.shields.io/badge/Email-bibas.baj%40gmail.com-EEF1F4?style=for-the-badge&labelColor=0B0D10" alt="Email"></a>
 </p>
 
@@ -24,25 +25,21 @@
 - **Mobile apps** for customers, riders and vendors
 - **Design** for brands, social media, proposals and reports
 
-### My products
+### Projects done
 
-| Project | What it is | Built with |
+| Project | Type | What was delivered |
 |---|---|---|
-| [Xaritoo](https://xaritoo.com/) | Super app for Nepal. Shopping, food, groceries and parcels | TypeScript, Coolify |
-| [Trixel Pro](https://trixelpro.com/) | Sales, credit and staff targets for salon product dealers | React, TypeScript |
-| [GenerateInvoice](https://generateinvoice.store/) | Free invoice maker for any business | Web app, PDF |
-| [TackTrip](https://tacktrip.com/) | Treks and tours in Nepal and India, with a partner portal | WordPress, Stripe |
+| [Xaritoo](https://xaritoo.com/) | SaaS platform | Super app for Nepal. Shopping, food, groceries and parcels with vendor, rider and admin panels |
+| [Trixel Pro](https://trixelpro.com/) | SaaS platform | Sales, credit and staff targets for salon product dealers |
+| [GenerateInvoice](https://generateinvoice.store/) | SaaS platform | Free invoice maker with PDFs, taxes and 30+ currencies |
+| [E-Bike Canada](https://sporty-mediumblue-hedgehog-89.hostingersite.com/) | E-commerce | E-bike sales and rentals with live booking, 3D product views and owner dashboard |
+| [Karvannall Professional](https://karvannall.in/) | E-commerce | Hair care store for India plus a wholesale portal for salons |
+| [TackTrip](https://tacktrip.com/) | Business website | Treks and tours in Nepal and India with a partner portal |
+| [Kamana Freight](https://kamanafreight.com/) | Business website | Full rebuild and SEO plan for a Kathmandu freight forwarder |
+| [ScrapDog](https://scrapdog.ca/) | Business website | Junk removal site with local pages for 15 Ontario towns |
+| [Chharito Sewa](https://chharitosewa.com/worldwide/) | Business website | Digital agency site for SEO, web and AI services |
 
-### Client work
-
-| Project | What I did |
-|---|---|
-| [Kamana Freight](https://kamanafreight.com/) | Full rebuild and SEO plan for a Kathmandu freight forwarder |
-| [ScrapDog](https://scrapdog.ca/) | Junk removal site with local pages for 15 Ontario towns |
-| [E-Bike Canada](https://sporty-mediumblue-hedgehog-89.hostingersite.com/) | E-bike sale and rental shop with live booking and 3D product views |
-| [Karvannall Professional](https://karvannall.in/) | Hair care store for India and a wholesale portal for salons |
-
-Client code stays private. Ask me for a walkthrough.
+Source code for these projects is private. Ask me for a walkthrough.
 
 ### AI and automation work
 
@@ -81,4 +78,4 @@ Client code stays private. Ask me for a walkthrough.
 
 ### Let's work together
 
-Have a site to build or a keyword to rank for? WhatsApp **+977 982-9311182** or email **bibas.baj@gmail.com** and I'll reply with a plan and a price.
+Have a site to build or a keyword to rank for? WhatsApp **+977 982-9311182** or email **bibas.baj@gmail.com** and I'll reply with a plan and a price. Ask for a **free website and SEO audit**.
