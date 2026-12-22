@@ -34,12 +34,24 @@
 | [GenerateInvoice](https://generateinvoice.store/) | SaaS platform | Free invoice maker with PDFs, taxes and 30+ currencies |
 | [E-Bike Canada](https://sporty-mediumblue-hedgehog-89.hostingersite.com/) | E-commerce | E-bike sales and rentals with live booking, 3D product views and owner dashboard |
 | [Karvannall Professional](https://karvannall.in/) | E-commerce | Hair care store for India plus a wholesale portal for salons |
+| [Dmariyo](https://dmariyo.com/) | E-commerce | US hair care store with bundles and US warehouse delivery |
+| [Karisva](https://karisva.com/) | E-commerce | Multi-brand beauty store with USD and INR pricing and rewards |
+| [Tophimal Professional](https://tophimal.in/) | E-commerce | Herbal hair care store for India |
+| [Sourcing Nepal](https://sourcingnepal.com/) | Business website | Export and sourcing company for global buyers |
 | [TackTrip](https://tacktrip.com/) | Business website | Treks and tours in Nepal and India with a partner portal |
 | [Kamana Freight](https://kamanafreight.com/) | Business website | Full rebuild and SEO plan for a Kathmandu freight forwarder |
 | [ScrapDog](https://scrapdog.ca/) | Business website | Junk removal site with local pages for 15 Ontario towns |
 | [Chharito Sewa](https://chharitosewa.com/worldwide/) | Business website | Digital agency site for SEO, web and AI services |
 
 Source code for these projects is private. Ask me for a walkthrough.
+
+### Design work
+
+Luxury store interfaces, logos and brand kits, social media posts and ad creatives, product pages and labels, menus and flyers, proposals and pitch decks.
+
+### SEO work
+
+SEO audits for preownedpro.ca, laundryhub.com.np and karvannall.com, a 28-page SEO master plan for Kamana Freight, and a monthly SEO programme for a Dallas salon.
 
 ### AI and automation work
 
